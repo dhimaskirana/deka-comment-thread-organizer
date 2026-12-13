@@ -1,0 +1,282 @@
+# Copyright (C) 2026 Dhimas Kirana
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Deka Comment Thread Organizer 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/deka-comment-thread-organizer\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-26T22:04:03+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: deka-comment-thread-organizer\n"
+
+#. Plugin Name of the plugin
+#: deka-comment-thread-organizer.php
+#: includes/class-dcto-admin.php:26
+#: includes/class-dcto-admin.php:126
+msgid "Deka Comment Thread Organizer"
+msgstr ""
+
+#. Description of the plugin
+#: deka-comment-thread-organizer.php
+msgid "Visually organize, nest, and restructure comment threads with drag-and-drop, rescue orphaned replies, and map standalone comments."
+msgstr ""
+
+#. Author of the plugin
+#: deka-comment-thread-organizer.php
+msgid "Dhimas Kirana"
+msgstr ""
+
+#. Author URI of the plugin
+#: deka-comment-thread-organizer.php
+msgid "https://www.dhimaskirana.com"
+msgstr ""
+
+#: includes/class-dcto-admin.php:27
+msgid "Comment Organizer"
+msgstr ""
+
+#: includes/class-dcto-admin.php:56
+#: includes/class-dcto-admin.php:144
+msgid "-- Search or Select a Post --"
+msgstr ""
+
+#: includes/class-dcto-admin.php:57
+#: includes/class-dcto-admin.php:196
+msgid "Select a post above to load and organize its comments."
+msgstr ""
+
+#: includes/class-dcto-admin.php:58
+#: includes/class-dcto-admin.php:228
+msgid "Select a post to inspect orphaned or standalone comments."
+msgstr ""
+
+#: includes/class-dcto-admin.php:59
+msgid "Loading comments..."
+msgstr ""
+
+#: includes/class-dcto-admin.php:60
+msgid "Scanning comments..."
+msgstr ""
+
+#: includes/class-dcto-admin.php:61
+msgid "No comments found on this post."
+msgstr ""
+
+#: includes/class-dcto-admin.php:62
+msgid "No orphaned or standalone top-level comments on this post."
+msgstr ""
+
+#: includes/class-dcto-admin.php:63
+msgid "Error loading comments."
+msgstr ""
+
+#: includes/class-dcto-admin.php:64
+msgid "No comments match this filter."
+msgstr ""
+
+#: includes/class-dcto-admin.php:65
+msgid "total comment"
+msgstr ""
+
+#: includes/class-dcto-admin.php:66
+msgid "total comments"
+msgstr ""
+
+#: includes/class-dcto-admin.php:67
+msgid "A comment cannot be nested inside itself."
+msgstr ""
+
+#: includes/class-dcto-admin.php:68
+#: includes/class-dcto-ajax.php:230
+msgid "Cannot nest a parent comment inside its own child reply."
+msgstr ""
+
+#. translators: 1: Child comment ID, 2: Parent comment ID.
+#: includes/class-dcto-admin.php:70
+#, php-format
+msgid "Comment #%1$d nested under Comment #%2$d!"
+msgstr ""
+
+#. translators: %d: Comment ID.
+#: includes/class-dcto-admin.php:72
+#, php-format
+msgid "Comment #%d promoted to top level!"
+msgstr ""
+
+#: includes/class-dcto-admin.php:73
+msgid "Failed to update comment hierarchy."
+msgstr ""
+
+#. translators: %d: Comment ID.
+#: includes/class-dcto-admin.php:75
+#, php-format
+msgid "Are you sure you want to permanently delete Comment #%d? This cannot be undone."
+msgstr ""
+
+#. translators: %d: Comment ID.
+#: includes/class-dcto-admin.php:77
+#, php-format
+msgid "Comment #%d deleted permanently."
+msgstr ""
+
+#: includes/class-dcto-admin.php:78
+#: includes/class-dcto-ajax.php:262
+msgid "Failed to delete comment."
+msgstr ""
+
+#. translators: %d: Parent comment ID.
+#: includes/class-dcto-admin.php:80
+#: includes/class-dcto-renderer.php:105
+#, php-format
+msgid "Reply to #%d"
+msgstr ""
+
+#. translators: %d: Nesting depth level number.
+#: includes/class-dcto-admin.php:82
+#: includes/class-dcto-renderer.php:90
+#, php-format
+msgid "Level %d"
+msgstr ""
+
+#: includes/class-dcto-admin.php:83
+#: includes/class-dcto-renderer.php:71
+msgid "↳ Drop to nest as child reply"
+msgstr ""
+
+#: includes/class-dcto-admin.php:84
+#: includes/class-dcto-renderer.php:252
+msgid "Top-Level (No Replies)"
+msgstr ""
+
+#: includes/class-dcto-admin.php:85
+#: includes/class-dcto-renderer.php:214
+#: includes/class-dcto-renderer.php:258
+msgid "Delete"
+msgstr ""
+
+#: includes/class-dcto-admin.php:120
+msgid "You do not have sufficient permissions to access this page."
+msgstr ""
+
+#: includes/class-dcto-admin.php:130
+msgid "Drag any comment card from the <strong>left tree</strong> or <strong>right sidebar</strong> onto another card to nest it as a reply, or drop onto empty canvas space to make it top-level."
+msgstr ""
+
+#: includes/class-dcto-admin.php:141
+msgid "Target Post:"
+msgstr ""
+
+#: includes/class-dcto-admin.php:148
+#: includes/class-dcto-ajax.php:104
+msgid "(No Title)"
+msgstr ""
+
+#: includes/class-dcto-admin.php:166
+msgid "0 total comments"
+msgstr ""
+
+#: includes/class-dcto-admin.php:170
+msgid "Expand All"
+msgstr ""
+
+#: includes/class-dcto-admin.php:174
+msgid "Collapse All"
+msgstr ""
+
+#: includes/class-dcto-admin.php:184
+msgid "Comment Hierarchy Tree"
+msgstr ""
+
+#: includes/class-dcto-admin.php:186
+msgid "Drop onto a card to nest as reply, or drop on empty canvas space to promote to top-level"
+msgstr ""
+
+#: includes/class-dcto-admin.php:193
+msgid "↳ Release here to promote as Top-Level Comment"
+msgstr ""
+
+#: includes/class-dcto-admin.php:205
+msgid "Needs Mapping / Review"
+msgstr ""
+
+#: includes/class-dcto-admin.php:209
+msgid "Broken parent replies & childless top-level comments ready to assign"
+msgstr ""
+
+#: includes/class-dcto-admin.php:216
+msgid "All"
+msgstr ""
+
+#: includes/class-dcto-admin.php:219
+msgid "Missing Parent"
+msgstr ""
+
+#: includes/class-dcto-admin.php:222
+msgid "No Children"
+msgstr ""
+
+#: includes/class-dcto-ajax.php:37
+msgid "Invalid request method."
+msgstr ""
+
+#: includes/class-dcto-ajax.php:43
+msgid "Unauthorized access."
+msgstr ""
+
+#: includes/class-dcto-ajax.php:55
+msgid "Comment not found."
+msgstr ""
+
+#: includes/class-dcto-ajax.php:59
+msgid "Comment does not belong to the selected post."
+msgstr ""
+
+#: includes/class-dcto-ajax.php:63
+msgid "You do not have permission to modify this comment."
+msgstr ""
+
+#: includes/class-dcto-ajax.php:132
+msgid "Invalid post ID."
+msgstr ""
+
+#: includes/class-dcto-ajax.php:214
+#: includes/class-dcto-ajax.php:256
+msgid "Invalid ID provided."
+msgstr ""
+
+#: includes/class-dcto-ajax.php:220
+msgid "A comment cannot be its own parent."
+msgstr ""
+
+#: includes/class-dcto-ajax.php:226
+msgid "Target parent comment does not belong to this post."
+msgstr ""
+
+#: includes/class-dcto-renderer.php:84
+msgid "Toggle replies"
+msgstr ""
+
+#. translators: %d: Missing parent comment ID.
+#: includes/class-dcto-renderer.php:98
+#: includes/class-dcto-renderer.php:174
+#, php-format
+msgid "Missing Parent #%d"
+msgstr ""
+
+#: includes/class-dcto-renderer.php:211
+msgid "Set comment_parent to 0"
+msgstr ""
+
+#: includes/class-dcto-renderer.php:212
+msgid "Make Top-Level"
+msgstr ""
+
+#: includes/class-dcto-renderer.php:213
+#: includes/class-dcto-renderer.php:257
+msgid "Delete comment permanently"
+msgstr ""
